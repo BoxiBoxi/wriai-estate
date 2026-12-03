@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wriai-estate/slot",
+	"title": "Khối dữ liệu theme",
+	"category": "widgets",
+	"icon": "layout",
+	"description": "Khối tự lấy bài viết, dự án hoặc công cụ của theme Wriai Estate (tin chính, đọc nhiều, máy tính vay...). Chọn loại khối ở cột phải.",
+	"keywords": [ "tin", "dự án", "bài viết", "wriai" ],
+	"attributes": {
+		"name": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"className": true,
+		"customClassName": true,
+		"html": false
+	},
+	"editorScript": "file:./editor.js"
+}

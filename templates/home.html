@@ -1,0 +1,55 @@
+<!-- wp:template-part {"slug":"header","area":"header","tagName":"header","className":"wes-header-part"} /-->
+
+<!-- wp:group {"tagName":"main","className":"wes-page wes-page--list","layout":{"type":"constrained"}} -->
+<main class="wp-block-group wes-page wes-page--list">
+<!-- wp:group {"align":"wide","className":"wes-layout","layout":{"type":"default"}} -->
+<div class="wp-block-group alignwide wes-layout"><!-- wp:group {"className":"wes-main","layout":{"type":"default"}} -->
+<div class="wp-block-group wes-main"><!-- wp:group {"className":"wes-sec","layout":{"type":"default"}} -->
+<div class="wp-block-group wes-sec"><!-- wp:group {"className":"wes-archive-head","layout":{"type":"default"}} -->
+<div class="wp-block-group wes-archive-head"><!-- wp:heading {"level":1} -->
+<h1 class="wp-block-heading">Tất cả tin tức</h1>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:query {"queryId":11,"query":{"perPage":10,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":true},"className":"wes-loop"} -->
+<div class="wp-block-query wes-loop"><!-- wp:post-template -->
+<!-- wp:group {"className":"wes-li","layout":{"type":"default"}} -->
+<div class="wp-block-group wes-li"><!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/10","className":"wes-img"} /-->
+
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:group {"className":"wes-meta","layout":{"type":"flex","flexWrap":"wrap"},"style":{"spacing":{"blockGap":"10px"}}} -->
+<div class="wp-block-group wes-meta"><!-- wp:post-terms {"term":"category","className":"wes-cat"} /-->
+
+<!-- wp:post-date {"format":"d/m/Y"} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:post-title {"level":3,"isLink":true,"className":"wes-li-title"} /-->
+
+<!-- wp:post-excerpt {"excerptLength":30,"className":"wes-card-excerpt"} /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+
+<!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"center"},"className":"wes-pager"} -->
+<!-- wp:query-pagination-previous {"label":"Trước"} /-->
+
+<!-- wp:query-pagination-numbers /-->
+
+<!-- wp:query-pagination-next {"label":"Sau"} /-->
+<!-- /wp:query-pagination -->
+
+<!-- wp:query-no-results -->
+<!-- wp:paragraph -->
+<p>Chưa có bài viết nào.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:query-no-results --></div>
+<!-- /wp:query --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"sidebar-home","tagName":"aside","className":"wes-aside"} /--></div>
+<!-- /wp:group -->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","area":"footer","tagName":"div"} /-->
